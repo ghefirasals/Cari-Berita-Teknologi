@@ -1,0 +1,7 @@
+streamlit>=1.40
+sentence-transformers[onnx]==5.7.0
+Sastrawi
+numpy
+pandas
+matplotlib
+ipython

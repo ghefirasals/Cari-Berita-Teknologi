@@ -1,0 +1,6 @@
+konfigurasi;P@5;R@5;MRR;MAP;MAP Set A;MAP Set B
+Semantic, dokumen utuh (dipotong di 512 token);0.643;0.827;0.911;0.810;0.935;0.684
+Semantic, potongan 200 kata (dipakai);0.607;0.791;0.905;0.827;0.959;0.694
+Hybrid RRF, k = 10;0.671;0.852;0.940;0.878;0.957;0.799
+Hybrid RRF, k = 60 (dipakai);0.657;0.836;0.940;0.869;0.953;0.785
+Hybrid RRF, k = 100;0.657;0.836;0.940;0.869;0.953;0.785

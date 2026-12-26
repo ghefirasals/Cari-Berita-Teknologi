@@ -1,0 +1,29 @@
+﻿query_id;set;query;relevant_docs;kriteria_relevansi
+Q1;A;telkomsel 5g;D4,D37,D39,D56,D67,D74,D82,D84,D131,D153,D184,D192;Artikel utama membahas layanan/jaringan Telkomsel 5G
+Q2;A;kuota internet tidak hangus;D12,D44,D101,D102,D167;Artikel membahas aturan kuota internet tidak hangus (Komdigi/operator)
+Q3;A;kebakaran hutan kalimantan;D10,D71,D93,D94,D181;Artikel membahas karhutla/kebakaran hutan dan dampaknya
+Q4;A;samsung galaxy z fold;D88,D118,D123,D138,D159,D163;Artikel membahas ponsel Samsung Galaxy Z Fold (7/8)
+Q5;A;malware curi data;D17,D142,D162,D186;Artikel membahas malware/spyware/infostealer yang mencuri data pengguna
+Q6;A;kebocoran data;D18,D34,D117,D133,D194;Artikel utama membahas kebocoran/pencurian data
+Q7;A;telkom infranexia;D79,D148,D180;Artikel membahas pemisahan aset infrastruktur Telkom ke InfraNexia
+Q8;A;harga ram naik;D16,D53,D183;Artikel membahas kenaikan harga RAM/memori
+Q9;A;startup ai miliarder;D41,D114,D143;Artikel membahas pendiri startup AI yang menjadi kaya raya
+Q10;A;blackout batam;D22,D23,D69;Artikel membahas pemadaman listrik total (blackout) di Batam
+Q11;A;canva pro;D20,D193;Artikel membahas langganan/paket Canva Pro
+Q12;A;indosat ai;D2,D19,D58,D109,D127;Artikel membahas strategi/produk AI Indosat
+Q13;A;iphone duo;D48,D124;Artikel yang topik utamanya iPhone Duo (lipat Apple)
+Q14;A;laptop asus;D6,D120,D171;Artikel membahas produk laptop ASUS
+N1;B;layanan internet generasi kelima dari operator seluler terbesar di Indonesia;D4,D37,D39,D56,D67,D74,D82,D84,D131,D153,D184,D192;Artikel utama membahas layanan/jaringan Telkomsel 5G
+N2;B;sisa paket data hilang saat masa aktif habis;D12,D44,D101,D102,D167;Artikel membahas aturan kuota internet tidak hangus (Komdigi/operator)
+N3;B;bencana asap akibat lahan terbakar di Borneo;D10,D71,D93,D94,D181;Artikel membahas karhutla/kebakaran hutan dan dampaknya
+N4;B;ponsel layar lipat keluaran Samsung model buku;D88,D118,D123,D138,D159,D163;Artikel membahas ponsel Samsung Galaxy Z Fold (7/8)
+N5;B;program jahat yang mencuri kata sandi pengguna;D17,D142,D162,D186;Artikel membahas malware/spyware/infostealer yang mencuri data pengguna
+N6;B;informasi pribadi masyarakat tersebar di internet;D18,D34,D117,D133,D194;Artikel utama membahas kebocoran/pencurian data
+N7;B;pemisahan bisnis jaringan serat optik Telkom ke anak usaha;D79,D148,D180;Artikel membahas pemisahan aset infrastruktur Telkom ke InfraNexia
+N8;B;kenapa memori komputer makin mahal;D16,D53,D183;Artikel membahas kenaikan harga RAM/memori
+N9;B;anak muda kaya raya berkat mendirikan perusahaan kecerdasan buatan;D41,D114,D143;Artikel membahas pendiri startup AI yang menjadi kaya raya
+N10;B;listrik padam total di Kepulauan Riau;D22,D23,D69;Artikel membahas pemadaman listrik total (blackout) di Batam
+N11;B;langganan aplikasi desain grafis premium dengan harga hemat;D20,D193;Artikel membahas langganan/paket Canva Pro
+N12;B;strategi kecerdasan buatan operator Ooredoo Hutchison;D2,D19,D58,D109,D127;Artikel membahas strategi/produk AI Indosat
+N13;B;ponsel lipat pertama buatan Apple;D48,D124;Artikel yang topik utamanya iPhone Duo (lipat Apple)
+N14;B;komputer jinjing terbaru buatan Asus;D6,D120,D171;Artikel membahas produk laptop ASUS
